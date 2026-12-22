@@ -13,6 +13,7 @@ strict: true
 engine:
   id: copilot
   copilot-sdk: true
+  model: auto
 network:
   allowed:
     - github.blog
