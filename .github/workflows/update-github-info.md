@@ -1,7 +1,7 @@
 ---
 name: update-github-info
 description: Propose concise, source-linked updates to the GitHub Info page for Mona's review.
-intent: Keep Mona's GitHub Info page current with practical, source-linked updates from official GitHub Blog and Changelog posts.
+intent: Keep Mona's GitHub Info page current with practical, source-linked updates from GitHub Blog, Changelog, and Awesome Copilot workflows.
 on:
   schedule: daily
   workflow_dispatch:
@@ -16,6 +16,7 @@ network:
   allowed:
     - github.blog
     - github.com
+    - awesome-copilot.github.com
 tools:
   edit: true
   web-fetch: {}
@@ -31,13 +32,18 @@ safe-outputs:
 
 # Update GitHub Info
 
-Read `notes/mona-notes.md` and `site/content/github-info.md`. Web-fetch both
-`https://github.blog/latest/` and `https://github.blog/changelog/`.
+Read `notes/mona-notes.md` and `site/content/github-info.md`. Web-fetch each of
+these pages:
+
+- `https://github.blog/latest/`
+- `https://github.blog/changelog/`
+- `https://awesome-copilot.github.com/workflows/`
 
 Find new, verifiable items that are useful to developers and fit the site's
-practical GitHub guidance. Preserve the existing content and editorial angle.
-Update only `site/content/github-info.md`; keep additions concise and include a
-direct source link for every claim drawn from a Blog or Changelog post. Do not
+practical GitHub guidance. Use Blog and Changelog posts for recent GitHub news
+and Awesome Copilot for workflow examples. Preserve the existing content and
+editorial angle. Update only `site/content/github-info.md`; keep additions
+concise and include a direct source link for every claim or example. Do not
 infer details that the sources do not support.
 
 Open at most one non-draft pull request for Mona to review, summarizing the
