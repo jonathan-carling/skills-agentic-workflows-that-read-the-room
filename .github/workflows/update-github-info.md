@@ -8,6 +8,7 @@ on:
   skip-if-match: 'is:pr is:open in:body "gh-aw-workflow-id: update-github-info"'
 permissions:
   contents: read
+  copilot-requests: write
 strict: true
 engine:
   id: copilot
