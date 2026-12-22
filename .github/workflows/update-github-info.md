@@ -12,7 +12,8 @@ strict: true
 engine:
   id: copilot
   copilot-sdk: true
-model: router
+model-routing: false
+model: claude-sonnet-5.5
 network:
   allowed:
     - github.blog
